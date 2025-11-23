@@ -1,0 +1,24 @@
+{
+  "app_hub_id": "92b75fd0-34cc-451c-942f-3dd0f283bcbd",
+  "appType": "APP",
+  "short_name": "Capture Form Builder",
+  "name": "Capture Form Builder",
+  "version": "1.0.0",
+  "developer": "HUB4CYBER Ltd (https://www.hub4cyber.com)",
+  "core_app": true,
+  "launch_path": "index.html",
+  "default_locale": "en",
+  "activities": {
+    "dhis": {
+      "href": "*"
+    }
+  },
+  "icons": {
+    "48": "capture-form-builder.png"
+  },
+  "manifest_generated_at": "Mon Nov 17 2025 11:40:06 GMT+0000 (Coordinated Universal Time)",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "scope": "."
+}

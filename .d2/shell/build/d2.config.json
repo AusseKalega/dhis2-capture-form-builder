@@ -1,0 +1,13 @@
+{
+  "type": "app",
+  "name": "capture-form-builder",
+  "version": "1.0.0",
+  "author": {
+    "name": "HUB4CYBER Ltd",
+    "email": "https://www.hub4cyber.com"
+  },
+  "title": "capture-form-builder",
+  "entryPoints": {
+    "app": "index.html"
+  }
+}
